@@ -6,7 +6,7 @@ import { LINKS } from '../data'
 export default function Hero() {
   return (
     <section id="top" className="mx-auto grid min-h-screen max-w-7xl items-center gap-14 px-5 pb-20 pt-36 lg:grid-cols-2">
-      <div>
+      <div className="min-w-0">
         <div className="flex flex-wrap gap-3">
           <a href={LINKS.kick} target="_blank" rel="noopener noreferrer" className="glass inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-sm font-semibold">
             <span className="relative flex h-2.5 w-2.5"><span className="absolute h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75" /><span className="relative h-2.5 w-2.5 rounded-full bg-magenta" /></span>
@@ -15,7 +15,7 @@ export default function Hero() {
           <span className="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-black" dir="ltr"><Sparkles size={14} className="text-magenta" /><ShinyText>2.1M+ LEGENDS</ShinyText></span>
         </div>
 
-        <h1 className="mt-6 font-display text-[clamp(3rem,10vw,7rem)] font-black leading-none text-white [text-shadow:0_0_calc(var(--g)*70px)_rgba(168,85,247,.9)]" dir="ltr">
+        <h1 className="mt-6 max-w-full overflow-visible whitespace-nowrap px-2 font-display text-[clamp(2.25rem,11vw,5rem)] font-black leading-none text-white lg:text-[clamp(3rem,5.6vw,5rem)] [text-shadow:0_0_calc(var(--g)*70px)_rgba(168,85,247,.9)]" dir="ltr">
           <SplitText text="3LI BOLTX" stagger={0.06} />
         </h1>
         <p className="mt-3 font-arabic text-4xl font-black text-neon md:text-6xl"><BlurText text="علي بولتكس" /></p>
@@ -37,8 +37,8 @@ export default function Hero() {
           </div>
           <div className="absolute inset-x-6 bottom-6" style={{ transform: 'translateZ(60px)' }}>
             <div className="mb-3 h-8 w-11 rounded-md bg-gradient-to-br from-yellow-200/70 to-yellow-500/50" />
-            <div className="font-arabic text-3xl font-black text-white">علي بولتكس</div>
-            <div className="mt-1 flex items-center justify-between text-xs text-purple-200" dir="ltr"><span className="tracking-widest">#BX 2100000</span><span>LEGEND</span></div>
+            <div className="font-arabic text-3xl font-black leading-snug text-white">علي بولتكس</div>
+<div className="mt-1.5 flex items-center justify-between text-xs text-purple-200" dir="ltr"><span dir="ltr" className="tracking-widest">#BX 2100000</span><span>LEGEND</span></div>
           </div>
         </div>
       </TiltedCard>
