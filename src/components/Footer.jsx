@@ -31,11 +31,12 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-3" dir="ltr">
             <a href={`tel:${PHONE}`} className="flex items-center gap-2 rounded-xl bg-purple-950/70 px-4 py-2 font-display text-sm font-bold text-neon transition hover:text-white"><Phone size={16} /> {PHONE}</a>
             <Magnet strength={0.25}><a href={WA} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet to-magenta px-4 py-2 text-sm font-bold text-white shadow-neon"><MessageCircle size={16} /> WhatsApp</a></Magnet>
-            <button onClick={copy} className="flex items-center gap-2 rounded-xl border border-purple-500/40 px-4 py-2 text-sm font-bold text-purple-100 transition hover:border-fuchsia-400" aria-label="Copy phone number">
+                        <button onClick={copy} className="flex items-center gap-2 rounded-xl border border-purple-500/40 px-4 py-2 text-sm font-bold text-purple-100 transition hover:border-fuchsia-400" aria-label="Copy phone number">
               {ok ? <Check size={16} className="text-emerald-400" /> : <Copy size={16} />} {ok ? 'Copied' : 'Copy'}
             </button>
           </div>
         </div>
+        <p className="mt-6 text-xs text-purple-300/60">موقع معجبين غير رسمي • جميع الحقوق لأصحابها</p>
       </div>
     </footer>
   )
